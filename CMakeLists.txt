@@ -25,15 +25,15 @@ else()
     endif()
 endif()
 
-add_library(lab2 src/Sha256.cpp src/ConsumerGroup.cpp)
-target_include_directories(lab2 PUBLIC include)
-target_link_libraries(lab2 PUBLIC Threads::Threads)
+add_library(checksum_core src/Sha256.cpp src/ConsumerGroup.cpp)
+target_include_directories(checksum_core PUBLIC include)
+target_link_libraries(checksum_core PUBLIC Threads::Threads)
 
 add_executable(tree_checksum src/tree_checksum.cpp)
-target_link_libraries(tree_checksum PRIVATE lab2)
+target_link_libraries(tree_checksum PRIVATE checksum_core)
 
 add_executable(producer_consumer_demo src/producer_consumer_demo.cpp)
-target_link_libraries(producer_consumer_demo PRIVATE lab2)
+target_link_libraries(producer_consumer_demo PRIVATE checksum_core)
 
 if(BUILD_TESTING)
     enable_testing()
