@@ -1,4 +1,4 @@
-#include "lab2/ConsumerGroup.hpp"
+#include "checksum/ConsumerGroup.hpp"
 
 ConsumerGroup::ConsumerGroup(
     std::size_t count,

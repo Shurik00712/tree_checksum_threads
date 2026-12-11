@@ -1,0 +1,10 @@
+/include/lab2/BlockingQueue.hpp Щенников Александр
+/include/lab2/ConsumableObject.hpp Щенников Александр
+/include/lab2/ConsumerGroup.hpp Щенников Александр
+/src/ConsumerGroup.cpp Щенников Александр
+/src/producer_consumer_demo.cpp Щенников Александр
+/tests/test_queue.cpp Щенников Александр
+/include/lab2/Sha256.hpp Артём Павлов
+/src/Sha256.cpp Артём Павлов
+/src/tree_checksum.cpp Артём Павлов
+/tests/test_sha256.cpp Артём Павлов
