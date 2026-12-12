@@ -17,6 +17,10 @@
 #include <thread>
 #include <vector>
 
+#ifdef _WIN32
+#include <windows.h>
+#endif
+
 namespace fs = std::filesystem;
 
 std::string errorReason(int error_number) {
@@ -111,6 +115,9 @@ std::string relativeUtf8(const fs::path& root, const fs::path& path) {
 }
 
 int main(int argc, char** argv) {
+#ifdef _WIN32
+    SetConsoleOutputCP(CP_UTF8);
+#endif
     fs::path root;
     fs::path output;
     std::size_t threads = std::max<std::size_t>(1, std::thread::hardware_concurrency());
